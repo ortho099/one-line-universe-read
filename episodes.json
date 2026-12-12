@@ -294,5 +294,39 @@
         "url": "/one-line-universe-read/letters/wait-for-me/en/"
       }
     }
+  },
+  {
+    "number": 9,
+    "slug": "leave-the-light-on",
+    "title": "留住盞燈",
+    "subtitle": "嗰兩個背影，仲未肯起身。",
+    "summary": "「爸爸未返」令父親翻出一篇遲回家的舊紀錄。他畫了一盞燈，和兒子走到門邊，薄紙上兩個背影卻仍留在桌旁。",
+    "universe": "日記宇宙 · 001",
+    "published": "2026-12-12",
+    "storyDate": "2027 年 1 月 2 日凌晨",
+    "sources": [
+      {
+        "title": "習慣成自然",
+        "url": "https://mykidnme.blogspot.com/2017/03/blog-post.html",
+        "date": "2017-03-01",
+        "connection": "原文記錄父親因近來習慣早回家，一次七點多仍未到家，兒子便詢問是否有事；另記科學專題的演講練習。故事借用「稍遲也會被掛念」的日常；夜燈記憶、午夜、日記回應、薄紙人物與成年父子對話均屬虛構。"
+      }
+    ],
+    "minutes": 6,
+    "url": "/one-line-universe-read/letters/leave-the-light-on/",
+    "versions": {
+      "yue": {
+        "title": "留住盞燈",
+        "url": "/one-line-universe-read/letters/leave-the-light-on/"
+      },
+      "zh-Hant": {
+        "title": "留著那盞燈",
+        "url": "/one-line-universe-read/letters/leave-the-light-on/zh-hant/"
+      },
+      "en": {
+        "title": "Leave the Light On",
+        "url": "/one-line-universe-read/letters/leave-the-light-on/en/"
+      }
+    }
   }
 ]
