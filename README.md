@@ -11,4 +11,4 @@
 
 本儲存庫為讀者提供網站、已刊章節及訂閱內容。作品由 CKY兒子與SLD爸爸（ortho099）提供；其有權授權的原創故事與網站素材採用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，容許署名及非商業用途的分享與改作。引用的原文與第三方素材不因收錄連結而自動受此授權涵蓋。完整條款見 [LICENSE](LICENSE)。
 
-「我的 AI 音樂」收錄 ACE-Step 生成的人聲歌曲，供網頁試聽。音檔另作處理，不隨上述故事與網站素材授權。
+「我的 AI 音樂」收錄以 ACE-Step、YuE2 和 [ACE Music](https://acemusic.ai) v1 Flash 生成的人聲歌曲，供網頁試聽。音檔另作處理，不隨上述故事與網站素材授權。
