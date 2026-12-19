@@ -328,5 +328,39 @@
         "url": "/one-line-universe-read/letters/leave-the-light-on/en/"
       }
     }
+  },
+  {
+    "number": 10,
+    "slug": "handle-out",
+    "title": "杯耳朝出面",
+    "subtitle": "隻杯放低咗。個位係留畀邊個？",
+    "summary": "薄紙上的人遞出一隻杯。兒子用白紙遮住畫面一角，替父親重講剛才的一幕。直到杯子放低，他們才看見桌子對面的座位。",
+    "universe": "日記宇宙 · 001",
+    "published": "2026-12-19",
+    "storyDate": "2027 年 1 月 2 日凌晨",
+    "sources": [
+      {
+        "title": "與小兒細說電影",
+        "url": "https://mykidnme.blogspot.com/2017/01/blog-post_10.html",
+        "date": "2017-01-10",
+        "connection": "原文記錄父親在孩子只看到電影開頭便要睡覺後，用兩晚把電影講給他聽，並寫下希望日後聽兒子講一部電影。故事借用這個願望。水杯、薄紙上的變化及成年父子的當晚對話均屬虛構。"
+      }
+    ],
+    "minutes": 5,
+    "url": "/one-line-universe-read/letters/handle-out/",
+    "versions": {
+      "yue": {
+        "title": "杯耳朝出面",
+        "url": "/one-line-universe-read/letters/handle-out/"
+      },
+      "zh-Hant": {
+        "title": "杯耳朝外",
+        "url": "/one-line-universe-read/letters/handle-out/zh-hant/"
+      },
+      "en": {
+        "title": "The Handle Faces Out",
+        "url": "/one-line-universe-read/letters/handle-out/en/"
+      }
+    }
   }
 ]
