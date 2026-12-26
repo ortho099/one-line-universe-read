@@ -362,5 +362,39 @@
         "url": "/one-line-universe-read/letters/handle-out/en/"
       }
     }
+  },
+  {
+    "number": 11,
+    "slug": "beyond-the-fold",
+    "title": "摺起一角",
+    "subtitle": "先試下，從嗰個位望過去。",
+    "summary": "父子把一張白紙摺成細模型，放入兩個萬字夾和一個樽蓋。從矮一點的位置看，桌上的東西有了另一個樣子。薄紙上的杯耳也正慢慢改變。",
+    "universe": "日記宇宙 · 001",
+    "published": "2026-12-26",
+    "storyDate": "2027 年 1 月 2 日凌晨",
+    "sources": [
+      {
+        "title": "做完Science Project Board",
+        "url": "https://mykidnme.blogspot.com/2017/02/science-project-board.html",
+        "date": "2017-02-04",
+        "connection": "原文記錄全家一起找資料、設計 Science Project 展板，使用日常飲品說明份量，並嘗試讓腦袋圖像超出平面。故事借用共同製作立體模型的想法。摺紙模型、紙上手掌、成年父子當晚對話及額外回憶均屬虛構。"
+      }
+    ],
+    "minutes": 5,
+    "url": "/one-line-universe-read/letters/beyond-the-fold/",
+    "versions": {
+      "yue": {
+        "title": "摺起一角",
+        "url": "/one-line-universe-read/letters/beyond-the-fold/"
+      },
+      "zh-Hant": {
+        "title": "摺起一角",
+        "url": "/one-line-universe-read/letters/beyond-the-fold/zh-hant/"
+      },
+      "en": {
+        "title": "A Fold in the Paper",
+        "url": "/one-line-universe-read/letters/beyond-the-fold/en/"
+      }
+    }
   }
 ]
